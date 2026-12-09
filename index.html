@@ -47,7 +47,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheet (cache-busted for GitHub Pages) -->
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 
   <!-- JSON-LD Structured Data (Person) -->
   <script type="application/ld+json">
@@ -219,9 +219,21 @@
 
           <div class="hero-visual reveal">
             <div class="portrait-stage">
-              <div class="portrait-backdrop" aria-hidden="true"></div>
-              <div class="portrait-frame">
-                <img src="assets/profile.jpg?v=4" alt="Md Moshiur Rahman, Flutter Developer" class="hero-photo" width="360" height="360" />
+              <div class="portrait-circle" aria-hidden="true"></div>
+
+              <!-- Editorial burst & arrow accents inspired by reference -->
+              <svg class="portrait-burst" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+                <path d="M12 28L6 18"></path>
+                <path d="M21 24L20 11"></path>
+                <path d="M29 28L36 20"></path>
+              </svg>
+              <svg class="portrait-arrow" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M36 8C20 10 12 22 16 38"></path>
+                <path d="M10 33l6 6 6-6"></path>
+              </svg>
+
+              <div class="portrait-cutout-wrap">
+                <img src="assets/profile-cutout.png?v=4" alt="Md Moshiur Rahman, Flutter Developer" class="hero-photo" width="340" height="340" />
               </div>
 
               <div class="float-chip chip-top">
