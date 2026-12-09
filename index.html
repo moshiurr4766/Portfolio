@@ -3,273 +3,1081 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Md Moshiur Rahman | Flutter Developer</title>
 
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <!-- Primary SEO Meta Tags -->
+  <title>Md Moshiur Rahman | Flutter Developer &amp; Junior Product Engineer</title>
+  <meta name="title" content="Md Moshiur Rahman | Flutter Developer &amp; Junior Product Engineer" />
+  <meta name="description" content="Flutter Developer with 2.5+ years of experience building cross-platform Android &amp; iOS apps, including COVR Hospitality and Flyd live on Google Play Store." />
+  <meta name="keywords" content="Md Moshiur Rahman, Flutter Developer, Junior Product Engineer, Dart, Riverpod, GetX, Clean Architecture, Firebase, Mobile App Developer Bangladesh" />
+  <meta name="author" content="Md Moshiur Rahman" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://moshiurr4766.github.io/Portfolio/" />
 
-  <!-- CSS -->
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://moshiurr4766.github.io/Portfolio/" />
+  <meta property="og:title" content="Md Moshiur Rahman | Flutter Developer &amp; Junior Product Engineer" />
+  <meta property="og:description" content="2.5+ years building cross-platform Flutter apps across 12+ projects, with 2 production apps live on Google Play Store." />
+  <meta property="og:image" content="https://moshiurr4766.github.io/Portfolio/assets/profile.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Md Moshiur Rahman | Flutter Developer" />
+  <meta name="twitter:description" content="Building fast, reliable cross-platform mobile apps with Flutter &amp; Dart." />
+  <meta name="twitter:image" content="https://moshiurr4766.github.io/Portfolio/assets/profile.png" />
+
+  <!-- Favicon & Theme Color -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta name="theme-color" content="#1E3A8A" />
+
+  <!-- Set initial theme before first paint (default: system preference) -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("portfolio-theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var theme = saved === "light" || saved === "dark" ? saved : (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
+
+  <!-- JSON-LD Structured Data (Person) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Md Moshiur Rahman",
+      "jobTitle": "Flutter Developer | Junior Product Engineer (Flutter)",
+      "url": "https://moshiurr4766.github.io/Portfolio/",
+      "image": "https://moshiurr4766.github.io/Portfolio/assets/profile.png",
+      "email": "mailto:moshiurr675@gmail.com",
+      "telephone": "+8801307266218",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Banasree, Dhaka",
+        "addressCountry": "BD"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Daffodil International University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Jahangirnagar University"
+        }
+      ],
+      "sameAs": [
+        "https://github.com/moshiurr4766",
+        "https://www.linkedin.com/in/moshiur-rahman-469306262"
+      ],
+      "knowsAbout": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "GetX",
+        "Clean Architecture",
+        "Firebase",
+        "REST API",
+        "Google Maps API",
+        "Android",
+        "iOS"
+      ]
+    }
+  </script>
 </head>
 
 <body>
-  <!-- HEADER -->
-  <header>
-    <div class="container">
-      <h1 class="logo">Md Moshiur Rahman</h1>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#contact">Contact</a></li>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient Grid & Gradient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient-orb orb-navy" aria-hidden="true"></div>
+  <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVBAR
+       ===================================================================== -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="Md Moshiur Rahman — Home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">Moshiur<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
-
-        <!-- Mobile Menu -->
-        <div class="menu-toggle">☰</div>
       </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark and light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-15.66 5.66 1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- Place your CV PDF at assets/Md_Moshiur_Rahman_Flutter_Developer.pdf -->
+        <a href="assets/Md_Moshiur_Rahman_Flutter_Developer.pdf" download="Md_Moshiur_Rahman_Flutter_Developer.pdf" class="btn btn-primary btn-sm nav-cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" x2="12" y1="15" y2="3"></line>
+          </svg>
+          <span>Download CV</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <div class="hero-text">
-        <h1 class="hero-greeting">Hello World! 👋</h1>
-        <h2 class="hero-name">I'm <span class="highlight">Moshiur Rahman</span></h2>
-        <div class="hero-subtitle">
-          <span class="typing-text">Flutter Developer</span>
-          <span class="separator">|</span>
-          <span>CSE Student</span>
-          <span class="separator">|</span>
-          <span>Problem Solver</span>
+  <main id="main-content">
+    <!-- ===================================================================
+         HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Currently open to opportunities</span>
+          </div>
+
+          <h1 class="hero-name reveal">Md Moshiur Rahman</h1>
+          <p class="hero-title reveal">Flutter Developer <span class="title-sep" aria-hidden="true">|</span> Junior Product Engineer (Flutter)</p>
+
+          <div class="hero-rotator reveal" aria-live="polite">
+            <span class="rotator-prefix">&gt;_</span>
+            <span class="typing-text" id="typing-text">Flutter Developer</span>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-tagline reveal">
+            I build fast, reliable cross-platform mobile apps that are live on the Google Play Store.
+          </p>
+
+          <div class="hero-meta reveal">
+            <span class="meta-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Banasree, Dhaka, Bangladesh
+            </span>
+
+            <div class="hero-socials" aria-label="Social profiles">
+              <a href="https://github.com/moshiurr4766" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/moshiur-rahman-469306262" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+              <a href="mailto:moshiurr675@gmail.com" class="social-icon" aria-label="Email moshiurr675@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-ctas reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="assets/Md_Moshiur_Rahman_Flutter_Developer.pdf" download="Md_Moshiur_Rahman_Flutter_Developer.pdf" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-badges reveal">
+            <span class="proof-badge">2.5+ Years Experience</span>
+            <span class="proof-badge">12+ Projects</span>
+            <span class="proof-badge proof-badge-live">
+              <span class="live-dot" aria-hidden="true"></span>
+              2 Apps Live on Google Play
+            </span>
+          </div>
         </div>
-        <div class="hero-description">
-          Crafting beautiful & performant mobile experiences
+
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <!-- Replace assets/profile.png with a crisp headshot if desired -->
+              <img src="assets/profile.png" alt="Md Moshiur Rahman, Flutter Developer" class="hero-photo" width="360" height="360" />
+            </div>
+
+            <div class="float-chip chip-top">
+              <span class="chip-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </span>
+              <div>
+                <strong>Flutter &amp; Dart</strong>
+                <span>Android &amp; iOS</span>
+              </div>
+            </div>
+
+            <div class="float-chip chip-bottom">
+              <span class="chip-icon chip-icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </span>
+              <div>
+                <strong>Google Play</strong>
+                <span>COVR &amp; Flyd Live</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="assets/profile.png" alt="Md Moshiur Rahman" class="hero-img" />
+    </section>
+
+    <!-- ===================================================================
+         ABOUT SECTION
+         =================================================================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Engineering Reliable Mobile Products</h2>
+        </div>
+
+        <div class="stats-row reveal">
+          <div class="stat-card">
+            <span class="stat-value">2.5+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">12+</span>
+            <span class="stat-label">Company &amp; Product Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">3.71</span>
+            <span class="stat-label">B.Sc. CSE CGPA / 4.00</span>
+          </div>
+          <div class="stat-card stat-card-accent">
+            <span class="stat-value">2 Live</span>
+            <span class="stat-label">Apps on Google Play</span>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-summary reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              Flutter Developer with <strong>2.5+ years of professional experience</strong> building cross-platform Android and iOS applications with Flutter and Dart, contributing to <strong>12+ company projects</strong> at <strong>SM Technology</strong> and <strong>Technovative</strong>.
+            </p>
+            <p>
+              Published <strong>COVR Hospitality</strong> and <strong>Flyd</strong> on the Google Play Store. Skilled in <strong>Riverpod</strong>, <strong>GetX</strong>, <strong>Clean Architecture</strong>, REST API integration, Firebase, Google Maps and local data persistence. Hands-on with debugging, performance optimization, TestFlight testing and app store releases.
+            </p>
+            <p>
+              Familiar with AI-assisted development and collaborative Git workflows. CSE graduate (CGPA 3.71/4.00), currently pursuing a <strong>Professional Master of Science in Computer Science</strong> at Jahangirnagar University.
+            </p>
+          </article>
+
+          <aside class="glass-card quick-facts reveal" aria-label="Quick facts">
+            <h3>Quick Facts</h3>
+            <dl class="facts-list">
+              <div class="fact-item">
+                <dt>Location</dt>
+                <dd>Banasree, Dhaka, Bangladesh</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Education</dt>
+                <dd>PMSCS @ Jahangirnagar University (Present) &bull; B.Sc. CSE @ DIU (3.71)</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Languages</dt>
+                <dd>Bangla (Native), English (Professional)</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Open To</dt>
+                <dd class="fact-highlight">Junior Product Engineer (Flutter) roles</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
       </div>
-      <div class="hero-buttons">
-        <a href="#contact" class="btn btn-primary">Let's Connect</a>
-        <a href="#projects" class="btn btn-secondary">View My Work</a>
+    </section>
+
+    <!-- ===================================================================
+         SKILLS SECTION (Filterable Bento Grid — Zero Fake Percentage Bars)
+         =================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Stack</span>
+          <h2 class="section-title">Production-Tested Skills &amp; Tooling</h2>
+          <p class="section-subtitle">
+            Organized by engineering domain — everything I use daily to architect, test, and ship apps.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skill categories">
+          <button class="filter-btn active" type="button" data-skill-filter="all" role="tab" aria-selected="true">All Domains</button>
+          <button class="filter-btn" type="button" data-skill-filter="mobile" role="tab" aria-selected="false">Mobile &amp; Architecture</button>
+          <button class="filter-btn" type="button" data-skill-filter="data" role="tab" aria-selected="false">APIs, Firebase &amp; Data</button>
+          <button class="filter-btn" type="button" data-skill-filter="workflow" role="tab" aria-selected="false">Testing, AI &amp; Release</button>
+          <button class="filter-btn" type="button" data-skill-filter="languages" role="tab" aria-selected="false">Other Languages</button>
+        </div>
+
+        <div class="skills-bento">
+          <article class="skill-card reveal" data-skill-group="mobile">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+              </span>
+              <h3>Mobile Development</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Android</span><span class="chip">iOS</span><span class="chip">Responsive UI</span><span class="chip">Custom Widgets</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="mobile">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+              </span>
+              <h3>State Management</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Riverpod</span><span class="chip">GetX</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="mobile">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </span>
+              <h3>Architecture</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Clean Architecture</span><span class="chip">MVC</span><span class="chip">Scalable Code Structure</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="data">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </span>
+              <h3>API Integration</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">REST API</span><span class="chip">HTTP</span><span class="chip">Dio</span><span class="chip">JSON</span><span class="chip">Third-Party APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="data">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              </span>
+              <h3>Firebase</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Authentication</span><span class="chip">Cloud Firestore</span><span class="chip">Storage</span><span class="chip">Push Notifications</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="data">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              </span>
+              <h3>Local Data Persistence</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Hive</span><span class="chip">SharedPreferences</span><span class="chip">Caching</span><span class="chip">Offline Data Handling</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="data">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>
+              </span>
+              <h3>Maps &amp; Location</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Google Maps API</span><span class="chip">Location-Based Services</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="workflow">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <h3>Testing &amp; Debugging</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">App Testing</span><span class="chip">Debugging</span><span class="chip">Error Handling</span><span class="chip">Crash Troubleshooting</span><span class="chip">Performance Optimization</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="workflow">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" x2="6" y1="9" y2="21"/></svg>
+              </span>
+              <h3>Tools &amp; Version Control</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Git Branching</span><span class="chip">Android Studio</span><span class="chip">VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="workflow">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              </span>
+              <h3>AI-Assisted Development</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Google Antigravity</span><span class="chip">AI-Assisted Code Generation &amp; Debugging</span><span class="chip">Manual Code Review &amp; Validation</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="workflow">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+              </span>
+              <h3>Deployment</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Google Play Store</span><span class="chip">Apple App Store</span><span class="chip">TestFlight</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-group="languages">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Other Programming</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Python</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">C#</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">HTML</span><span class="chip">CSS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EXPERIENCE SECTION (Vertical Timeline)
+         =================================================================== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Timeline</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">
+            2.5+ years shipping production Android &amp; iOS apps in collaborative engineering teams.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Flutter Developer</h3>
+                  <p class="timeline-company">
+                    <a href="https://smtech24.com" target="_blank" rel="noopener noreferrer">SM Technology (smtech24.com)</a>
+                    <span>&bull; Banasree, Dhaka</span>
+                  </p>
+                </div>
+                <span class="timeline-date">Jan 2026 – Aug 2026</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Developed, maintained and published cross-platform Android and iOS apps with Flutter and Dart across <strong>5+ company projects</strong> in a team environment</li>
+                <li>Translated UI/UX designs and product requirements into responsive interfaces with reusable widgets and modular components</li>
+                <li>Managed state with <strong>Riverpod</strong> and <strong>GetX</strong> following Clean Architecture</li>
+                <li>Integrated REST APIs (HTTP, Dio), Firebase services and Google Maps location features</li>
+                <li>Implemented local persistence and offline handling with <strong>Hive</strong> and <strong>SharedPreferences</strong></li>
+                <li>Tested iOS builds with <strong>TestFlight</strong> and released to <strong>Apple App Store</strong> and <strong>Google Play Store</strong></li>
+                <li>Debugged crashes, handled errors and optimized performance for production reliability</li>
+                <li>Collaborated using Git and GitHub branching workflows</li>
+                <li>Delivered <strong>COVR Hospitality</strong> and <strong>Flyd</strong> from development to live Google Play releases</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Flutter Developer</h3>
+                  <p class="timeline-company">
+                    <a href="https://techenovative.com" target="_blank" rel="noopener noreferrer">Technovative (techenovative.com)</a>
+                    <span>&bull; Pallabi, Mirpur, Dhaka</span>
+                  </p>
+                </div>
+                <span class="timeline-date">Jan 2024 – Dec 2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Contributed to <strong>7+ company projects</strong> building and maintaining Flutter/Dart mobile apps</li>
+                <li>Built responsive interfaces and reusable custom widgets</li>
+                <li>Integrated REST APIs and Firebase services</li>
+                <li>Worked with <strong>SQL Server</strong> for database operations and data management</li>
+                <li>Debugged issues, supported maintenance and provided technical support</li>
+                <li>Collaborated with the team to deliver project requirements</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PROJECTS SECTION (Phone Mockup Frames + Live App Prominence + Filter)
+         =================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">Shipped Apps &amp; Engineering Projects</h2>
+          <p class="section-subtitle">
+            Production mobile apps live on Google Play alongside end-to-end Flutter &amp; Firebase systems.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by stack">
+          <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects (4)</button>
+          <button class="filter-btn" type="button" data-project-filter="live" role="tab" aria-selected="false">Live on Google Play</button>
+          <button class="filter-btn" type="button" data-project-filter="firebase" role="tab" aria-selected="false">Firebase</button>
+          <button class="filter-btn" type="button" data-project-filter="maps" role="tab" aria-selected="false">Google Maps API</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: COVR Hospitality (Live on Google Play) -->
+          <article class="project-card project-featured reveal" data-project-tags="all live flutter dart playstore">
+            <div class="project-mockup">
+              <div class="phone-frame" aria-label="COVR Hospitality app screenshot frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen phone-screen-covr">
+                  <!--
+                    SCREENSHOT PLACEHOLDER:
+                    1. Save your screenshot at: assets/projects/covr.png
+                    2. Uncomment the <img> below and remove .mockup-placeholder:
+                    <img src="assets/projects/covr.png" alt="COVR Hospitality app screenshot" class="mockup-img" loading="lazy" />
+                  -->
+                  <div class="mockup-placeholder">
+                    <span class="mockup-pill">Google Play Live</span>
+                    <strong>COVR Hospitality</strong>
+                    <span>Map-Based Shift Discovery</span>
+                    <div class="mockup-ui-bars" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <small>Drop screenshot: assets/projects/covr.png</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="live-badge">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  LIVE ON GOOGLE PLAY
+                </span>
+                <span class="project-period">Mar 2026 – Aug 2026</span>
+              </div>
+
+              <h3>COVR Hospitality</h3>
+              <p class="project-org">Company Project &bull; SM Technology</p>
+              <p class="project-desc">
+                Mobile job marketplace connecting hospitality businesses with skilled professionals. Features map-based shift discovery, shift posting and applications, ratings and work verification.
+              </p>
+
+              <div class="chip-list">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Google Play Store</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.covr.hospitality.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.508.22-.99.609-1.335zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                  </svg>
+                  <span>View on Google Play</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Flyd (Live on Google Play) -->
+          <article class="project-card project-featured reveal" data-project-tags="all live flutter dart playstore">
+            <div class="project-mockup">
+              <div class="phone-frame" aria-label="Flyd app screenshot frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen phone-screen-flyd">
+                  <!--
+                    SCREENSHOT PLACEHOLDER:
+                    1. Save your screenshot at: assets/projects/flyd.png
+                    2. Uncomment the <img> below and remove .mockup-placeholder:
+                    <img src="assets/projects/flyd.png" alt="Flyd carpooling app screenshot" class="mockup-img" loading="lazy" />
+                  -->
+                  <div class="mockup-placeholder">
+                    <span class="mockup-pill">Google Play Live</span>
+                    <strong>Flyd</strong>
+                    <span>Carpooling &amp; Woman Mode</span>
+                    <div class="mockup-ui-bars" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <small>Drop screenshot: assets/projects/flyd.png</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="live-badge">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  LIVE ON GOOGLE PLAY
+                </span>
+                <span class="project-period">Apr 2026 – Jun 2026</span>
+              </div>
+
+              <h3>Flyd</h3>
+              <p class="project-org">Company Project &bull; SM Technology</p>
+              <p class="project-desc">
+                Carpooling and ride-sharing app connecting drivers with empty seats to riders going the same way. Features in-app chat, carbon-savings tracking, and women-only matching mode (Woman Mode).
+              </p>
+
+              <div class="chip-list">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Google Play Store</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.flyd.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.508.22-.99.609-1.335zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                  </svg>
+                  <span>View on Google Play</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: ShohozKaz -->
+          <article class="project-card reveal" data-project-tags="all firebase flutter dart">
+            <div class="project-mockup">
+              <div class="phone-frame" aria-label="ShohozKaz app screenshot frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen phone-screen-shohoz">
+                  <!--
+                    SCREENSHOT PLACEHOLDER:
+                    1. Save your screenshot at: assets/projects/shohozkaz.png
+                    2. Uncomment the <img> below and remove .mockup-placeholder:
+                    <img src="assets/projects/shohozkaz.png" alt="ShohozKaz app screenshot" class="mockup-img" loading="lazy" />
+                  -->
+                  <div class="mockup-placeholder">
+                    <span class="mockup-pill mockup-pill-oss">Final Year Project</span>
+                    <strong>ShohozKaz</strong>
+                    <span>Daily-Wage Job Marketplace</span>
+                    <div class="mockup-ui-bars" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <small>Drop screenshot: assets/projects/shohozkaz.png</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-tag">Final Year Project</span>
+                <span class="project-period">Mar 2025 – Dec 2025</span>
+              </div>
+
+              <h3>ShohozKaz</h3>
+              <p class="project-desc">
+                Localized job marketplace for short-term and daily-wage jobs. Features live chat, real-time notifications, role-based access, KYC verification, admin panel, and payment system. Built independently end to end with a responsive Flutter UI.
+              </p>
+
+              <div class="chip-list">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Firebase</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/moshiurr4766/ShohozKaz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: DIU Travel Mate -->
+          <article class="project-card reveal" data-project-tags="all firebase maps flutter dart">
+            <div class="project-mockup">
+              <div class="phone-frame" aria-label="DIU Travel Mate app screenshot frame">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen phone-screen-diu">
+                  <!--
+                    SCREENSHOT PLACEHOLDER:
+                    1. Save your screenshot at: assets/projects/diu-travel-mate.png
+                    2. Uncomment the <img> below and remove .mockup-placeholder:
+                    <img src="assets/projects/diu-travel-mate.png" alt="DIU Travel Mate app screenshot" class="mockup-img" loading="lazy" />
+                  -->
+                  <div class="mockup-placeholder">
+                    <span class="mockup-pill mockup-pill-oss">Academic Project</span>
+                    <strong>DIU Travel Mate</strong>
+                    <span>Live Campus Bus Tracker</span>
+                    <div class="mockup-ui-bars" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <small>Drop screenshot: assets/projects/diu-travel-mate.png</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-tag">Academic Project</span>
+                <span class="project-period">Jan 2025 – Jun 2025</span>
+              </div>
+
+              <h3>DIU Travel Mate</h3>
+              <p class="project-desc">
+                University transport app for tracking campus buses in real time with Google Maps API and secure student authentication.
+              </p>
+
+              <div class="chip-list">
+                <span class="chip">Flutter</span>
+                <span class="chip">Dart</span>
+                <span class="chip">Firebase</span>
+                <span class="chip">Google Maps API</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/moshiurr4766/Diu_Travel_Mate" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION, AWARDS & LANGUAGES SECTION
+         =================================================================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education, Awards &amp; Languages</h2>
+        </div>
+
+        <div class="edu-layout">
+          <div class="edu-list">
+            <article class="glass-card edu-card reveal">
+              <div class="edu-head">
+                <div>
+                  <h3>Professional Master of Science in Computer Science (PMSCS)</h3>
+                  <p class="edu-school">Jahangirnagar University</p>
+                </div>
+                <span class="edu-date">May 2026 – Present</span>
+              </div>
+            </article>
+
+            <article class="glass-card edu-card reveal">
+              <div class="edu-head">
+                <div>
+                  <h3>B.Sc. in Computer Science and Engineering</h3>
+                  <p class="edu-school">Daffodil International University</p>
+                </div>
+                <span class="edu-date">Jan 2022 – Dec 2025</span>
+              </div>
+              <span class="edu-grade">CGPA 3.71 / 4.00</span>
+            </article>
+
+            <article class="glass-card edu-card reveal">
+              <div class="edu-head">
+                <div>
+                  <h3>HSC (Science)</h3>
+                  <p class="edu-school">Police Lines School And College, Bogura &bull; Rajshahi Board</p>
+                </div>
+                <span class="edu-date">2020</span>
+              </div>
+              <span class="edu-grade">GPA 5.00 / 5.00</span>
+            </article>
+
+            <article class="glass-card edu-card reveal">
+              <div class="edu-head">
+                <div>
+                  <h3>SSC (Science)</h3>
+                  <p class="edu-school">Bara Pathar High School, Bogura &bull; Rajshahi Board</p>
+                </div>
+                <span class="edu-date">2018</span>
+              </div>
+              <span class="edu-grade">GPA 5.00 / 5.00</span>
+            </article>
+          </div>
+
+          <div class="edu-sidebar">
+            <article class="glass-card award-card reveal">
+              <span class="award-badge">Award &bull; Fall 2023</span>
+              <h3>Dean's List Award</h3>
+              <p>
+                Awarded by the <strong>Faculty of Science and Information Technology (FSIT)</strong> at Daffodil International University for outstanding academic performance.
+              </p>
+
+              <div class="award-thumb">
+                <img src="assets/ach.jpg" alt="Dean's List Award certificate from Daffodil International University" id="award-img" loading="lazy" />
+              </div>
+
+              <div class="award-actions">
+                <a href="https://bit.ly/4gltjdF" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Verify Award</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" id="preview-award-btn">Preview Certificate</button>
+              </div>
+            </article>
+
+            <article class="glass-card lang-card reveal">
+              <h3>Languages</h3>
+              <div class="lang-items">
+                <div class="lang-item">
+                  <strong>Bangla</strong>
+                  <span>Native</span>
+                </div>
+                <div class="lang-item">
+                  <strong>English</strong>
+                  <span>Professional</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's build something great together</h2>
+          <p class="section-subtitle">
+            Looking for a Junior Product Engineer (Flutter) who ships reliable apps? Send a message or connect directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-note">Available for product engineering roles, mobile teams, and technical interviews.</p>
+
+            <div class="contact-items">
+              <div class="contact-row">
+                <a href="mailto:moshiurr675@gmail.com" class="contact-row-link">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <span>
+                    <small>Email</small>
+                    <strong>moshiurr675@gmail.com</strong>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="moshiurr675@gmail.com" aria-label="Copy email address" title="Copy email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <a href="tel:+8801307266218" class="contact-row-link">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <span>
+                    <small>Phone</small>
+                    <strong>+880 1307 266218</strong>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="+8801307266218" aria-label="Copy phone number" title="Copy phone">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-row-link">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <span>
+                    <small>Location</small>
+                    <strong>Banasree, Dhaka, Bangladesh</strong>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-buttons">
+              <a href="mailto:moshiurr675@gmail.com" class="btn btn-primary btn-sm">Email Me</a>
+              <a href="https://www.linkedin.com/in/moshiur-rahman-469306262" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn</a>
+              <a href="https://github.com/moshiurr4766" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+            </div>
+          </div>
+
+          <!--
+            FORMSPREE SETUP (Free static form backend):
+            1. Sign up at https://formspree.io and create a new form.
+            2. Copy your endpoint URL (e.g. https://formspree.io/f/xabcdefg).
+            3. Replace YOUR_FORMSPREE_ID in the action attribute below.
+            Note: While YOUR_FORMSPREE_ID is unchanged, script.js gracefully falls back to opening mailto:moshiurr675@gmail.com.
+          -->
+          <form id="contact-form" class="glass-card contact-form reveal" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Junior Product Engineer (Flutter) Role" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about the role, team, or product..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Md Moshiur Rahman. Built with Flutter-grade care.</p>
+
+      <div class="footer-links">
+        <a href="https://github.com/moshiurr4766" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/moshiur-rahman-469306262" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:moshiurr675@gmail.com" aria-label="Email">Email</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+          </svg>
+        </a>
       </div>
     </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-content">
-      <p>
-        I'm <b>Md Moshiur Rahman</b>, a Flutter Developer from Bangladesh, currently pursuing a
-        <b>B.Sc. in Computer Science and Engineering</b> at <b>Daffodil International University</b> (Expected Graduation: 2025).
-        I enjoy building user-focused mobile apps using <b>Flutter & Dart</b>, and I’m experienced in <b>Python, C, and Java</b>,
-        with growing knowledge in <b>Machine Learning</b>.
-      </p>
-
-      <div class="about-cards">
-        <div class="card">
-          🎓
-          <h3>Education</h3>
-          <p>B.Sc. in CSE, Daffodil International University (2021–2025)</p>
-        </div>
-        <div class="card">
-          📍
-          <h3>Location</h3>
-          <p>Dhaka, Bangladesh</p>
-        </div>
-        <div class="card">
-          💻
-          <h3>Focus</h3>
-          <p>Flutter • Dart • Firebase</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section dark">
-    <h2 class="section-title">My Skills</h2>
-    <div class="skills-categories">
-      <div class="skill-category">
-        <h3>Mobile Development</h3>
-        <div class="skills-grid">
-          <div class="skill"><span>Flutter / Dart</span><div class="bar"><div style="width: 90%"></div></div></div>
-          <div class="skill"><span>Firebase</span><div class="bar"><div style="width: 85%"></div></div></div>
-          <div class="skill"><span>REST APIs</span><div class="bar"><div style="width: 85%"></div></div></div>
-          <div class="skill"><span>State Management</span><div class="bar"><div style="width: 80%"></div></div></div>
-        </div>
-      </div>
-      
-      <div class="skill-category">
-        <h3>Programming Languages</h3>
-        <div class="skills-grid">
-          <div class="skill"><span>Python</span><div class="bar"><div style="width: 70%"></div></div></div>
-          <div class="skill"><span>C</span><div class="bar"><div style="width: 70%"></div></div></div>
-          <div class="skill"><span>Java</span><div class="bar"><div style="width: 70%"></div></div></div>
-        </div>
-      </div>
-
-      <div class="skill-category">
-        <h3>Tools & Technologies</h3>
-        <div class="skills-grid">
-          <div class="skill"><span>Git & GitHub</span><div class="bar"><div style="width: 75%"></div></div></div>
-          <div class="skill"><span>VS Code</span><div class="bar"><div style="width: 90%"></div></div></div>
-          <div class="skill"><span>Machine Learning</span><div class="bar"><div style="width: 60%"></div></div></div>
-          <div class="skill"><span>Android Studio</span><div class="bar"><div style="width: 70%"></div></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <h2 class="section-title">Projects</h2>
-    <div class="project-grid">
-      <div class="project-card">
-        
-        <div class="project-info">
-          <h3>ShohozKaz</h3>
-          <p>A Localized Job Marketplace for Short-Term and Daily-Wage Opportunities</p>
-          <ul class="project-features">
-            <li>Real-time job matching and notifications</li>
-            <li>Location-based job search and filtering</li>
-            <li>Secure payment integration</li>
-            <li>User rating and review system</li>
-            <li>Multilingual support (Bangla & English)</li>
-          </ul>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Google Maps</span>
-            <span class="tech-tag">GetX</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/moshiurr4766/ShohozKaz" class="project-link">🔗 View Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        
-        <div class="project-info">
-          <h3>Full Stack Dynamic Portfolio</h3>
-          <p>A comprehensive portfolio website with dynamic content management</p>
-          <ul class="project-features">
-            <li>Custom CMS for content updates</li>
-            <li>Responsive design across devices</li>
-            <li>Project showcase with filtering</li>
-            <li>Blog section with markdown support</li>
-            <li>Contact form with email integration</li>
-          </ul>
-          <div class="project-tech">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-tag">MongoDB</span>
-            <span class="tech-tag">Express</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/moshiurr4766/Full_Stack_Dynamic_Portfolio_Moshiur_4766" class="project-link">� View Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        
-
-        <div class="project-info">
-          <h3>DIU Travel Mate</h3>
-          <p>University Transport Management and Tracking Application</p>
-          <ul class="project-features">
-            <li>Real-time bus tracking</li>
-            <li>Schedule management system</li>
-            <li>Route optimization</li>
-            <li>Student verification system</li>
-            <li>Push notifications for updates</li>
-          </ul>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Google Maps API</span>
-            <span class="tech-tag">Provider</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/moshiurr4766/Diu_Travel_Mate" class="project-link">🔗 View Code</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACHIEVEMENTS -->
-  <section id="achievements" class="section">
-    <h2 class="section-title">Achievements & Certifications</h2>
-    <div class="achievements-grid">
-      <div class="achievement-card featured">
-        <img src="assets/ach.jpg" alt="Dean's List Award" class="achievement-img full-width">
-        <div class="achievement-content">
-          <div class="achievement-header">
-            <div class="achievement-icon">🏆</div>
-            <h3>Dean's List Award</h3>
-          </div>
-          <div class="achievement-details">
-            <p><strong>Institution:</strong> Daffodil International University</p>
-            <p><strong>Faculty:</strong> Faculty of Science and Information Technology (FSIT)</p>
-            <p><strong>Student ID:</strong> 221-15-4766</p>
-            <p><strong>Recognition:</strong> Outstanding Academic Excellence</p>
-          </div>
-          <span class="achievement-date">Fall 2023</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section dark">
-    <h2 class="section-title">Contact Me</h2>
-    <div class="contact-container">
-      <div class="contact-info">
-        <div class="contact-details">
-          <a href="mailto:moshiurr1505@gmail.com" class="contact-item">
-            <span class="contact-icon">📧</span>
-            <span>rahman15-4766@diu.edu.bd</span>
-          </a>
-          <a href="tel:+8801307266218" class="contact-item">
-            <span class="contact-icon">📞</span>
-            <span>+880 1307266218</span>
-          </a>
-          <a href="https://maps.google.com/?q=Dhaka,Bangladesh" target="_blank" class="contact-item">
-            <span class="contact-icon">📍</span>
-            <span>Dhaka, Bangladesh</span>
-          </a>
-        </div>
-        
-        <div class="social-links">
-          <a href="https://github.com/moshiurr4766" target="_blank" class="social-link">
-             GitHub
-          </a>
-          <a href="#" target="_blank" class="social-link">
-             LinkedIn
-          </a>
-          <a href="#" target="_blank" class="social-link">
-             Twitter
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Md Moshiur Rahman. All rights reserved.</p>
   </footer>
 
-  <!-- JS -->
+  <!-- Award Certificate Lightbox Modal -->
+  <div class="modal" id="award-modal" role="dialog" aria-modal="true" aria-labelledby="award-modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="award-modal-title">Dean's List Award Certificate &mdash; Fall 2023</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close certificate preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img src="assets/ach.jpg" alt="Dean's List Award Certificate Full View" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
   <script src="script.js"></script>
 </body>
 </html>
