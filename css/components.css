@@ -78,6 +78,12 @@
   gap: 5px;
 }
 
+@media (min-width: 1040px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+
 .menu-toggle span {
   width: 18px;
   height: 2px;
