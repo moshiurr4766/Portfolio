@@ -48,7 +48,7 @@ window.PORTFOLIO_DATA = {
         "pdf-lib",
         "PWA"
       ],
-      live: "https://resplendent-selkie-b1c7e6.netlify.app/",
+      live: "https://moshiurr4766.github.io/inkme-web/",
       github: "",
       image: ""
     },
