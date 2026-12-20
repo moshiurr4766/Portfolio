@@ -19,7 +19,7 @@ Portfolio/
     ├── images/           # profile-cutout.png, profile.jpg, ach.jpg
     ├── projects/         # Project screenshots
     ├── icons/            # favicon.svg
-    └── cv/               # Md_Moshiur_Rahman_CV_NATURO_Flutter_Developer.pdf
+    └── cv/               # Md_Moshiur_Rahman_CV.pdf
 ```
 
 ## Adding a New Project
